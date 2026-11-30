@@ -1,0 +1,11 @@
+OK | Auth: cadastro por convite cria a conta no Neon Auth e abre a sessão | usuário 99a461ff… em neon_auth."user", perfil participante/aprovada
+OK | Auth: sessão sobrevive a recarregar a página | 
+OK | Auth: sair encerra a sessão e rota protegida redireciona ao login | 
+OK | Auth: senha errada mostra mensagem de credenciais inválidas | 
+OK | Auth: entrar de novo com a senha correta | 
+OK | Auth: recuperação de acesso envia pedido ao Neon Auth (resposta neutra) | token de redefinição registrado pelo Neon Auth: 2
+OK | Object Storage: participante envia arquivo na atividade prática | objeto entregas/f4cb1102-5e80-40d9-a6a3-82c906b58136/afc5df30-b2a3-4a31-a3dd-52fe19c196c8.txt
+OK | Object Storage: coordenação abre o arquivo por URL assinada e o conteúdo confere | GET assinado 200 (35 bytes); sem assinatura 403
+OK | Realtime: contador de notificações atualiza ao vivo, sem recarregar | não lidas 7 → 8 sem recarregar
+FALHA | AI Gateway: assistente da aula chama o gateway pelo servidor | gateway respondeu 403 paid_plan_required (sem créditos); app mostrou: "O assistente de IA ainda não foi liberado para o programa (a coordenação precisa ativar créditos do AI Gateway"
+9/10 OK

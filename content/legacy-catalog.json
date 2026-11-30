@@ -1,0 +1,302 @@
+[
+ {
+  "id": "cidadania-digital",
+  "title": "Cidadania e segurança digital",
+  "category": "Primeiros passos",
+  "hours": 8,
+  "passingScore": 70,
+  "published": true,
+  "version": 1,
+  "summary": "Mais autonomia para aprender, colaborar e se proteger no mundo digital.",
+  "intro": "Formação piloto proposta para o TECH GIRL. Combine a leitura com as práticas: aproximadamente 2 horas por aula e 2 horas para organizar o projeto e a avaliação. A carga é uma proposta de planejamento, não um atestado de frequência. O conteúdo e os critérios devem ser validados pela coordenação antes da oferta institucional.",
+  "practicePrompt": "Crie um guia de segurança digital para uma estudante que está começando na tecnologia. Inclua: proteção da conta, verificação de mensagens suspeitas, compartilhamento de arquivos e convivência em grupo. Descreva pelo menos quatro decisões e justifique cada uma. Você pode colar a resposta ou um link para o material acompanhado de uma síntese autoral.",
+  "lessons": [
+   {
+    "id": "digital-1",
+    "title": "Sua identidade no mundo digital",
+    "body": "Uma conta digital reúne mais do que um nome de usuário. Ela pode dar acesso a mensagens, arquivos, contatos e trabalhos. Por isso, pense na conta como uma porta: uma senha longa e exclusiva protege a entrada, e uma segunda etapa de verificação acrescenta outra barreira. Evite reutilizar a mesma senha em serviços diferentes. Um gerenciador de senhas pode ajudar a manter credenciais distintas sem depender da memória.\n\nAntes de compartilhar um documento, observe quem realmente precisa acessar. As permissões de leitura, comentário e edição atendem a necessidades diferentes. Uma colega que só precisa consultar um roteiro não precisa receber permissão para alterá-lo. Revise também o endereço de quem receberá o convite. Uma letra trocada pode levar o arquivo para a pessoa errada.\n\nConstruir presença profissional não exige expor toda a vida pessoal. Você pode mostrar projetos, interesses e aprendizados preservando endereço residencial, documentos, senhas e outras informações que não contribuem para o objetivo da publicação. Quando aparecerem outras pessoas em fotos ou registros do projeto, combine previamente o uso dessas imagens.\n\nAo usar um computador compartilhado, encerre a sessão ao terminar. Fechar apenas a aba não garante a saída da conta. Confira também se algum arquivo pessoal ficou salvo na pasta de downloads. Segurança é uma rotina de pequenas decisões, não uma única configuração.",
+    "exercise": "Faça um inventário, sem registrar senhas: quais contas você usa para estudar? Quais têm verificação em duas etapas? Crie uma lista de melhorias e simule o compartilhamento de um arquivo com três níveis de permissão. Não envie suas senhas ou códigos de acesso à plataforma.",
+    "videoUrl": "",
+    "materialUrl": ""
+   },
+   {
+    "id": "digital-2",
+    "title": "Reconhecendo mensagens suspeitas",
+    "body": "Uma mensagem pode usar urgência, autoridade ou promessa de recompensa para provocar uma ação rápida. Um pedido para enviar senha, código de acesso ou pagamento inesperado merece verificação por um canal independente. O logotipo, o nome exibido e uma aparência bem feita não comprovam a origem da mensagem.\n\nObserve o contexto: você esperava aquele contato? O endereço e o domínio correspondem ao serviço? O pedido faz sentido? Um link pode mostrar um texto e abrir outro endereço. Antes de entrar em uma conta, prefira abrir o serviço pelo endereço que você já conhece, em vez de seguir uma mensagem recebida. HTTPS ajuda a proteger a conexão, mas não garante que o responsável pelo site seja confiável.\n\nSe algo parecer suspeito, não é preciso descobrir sozinha se houve fraude. Interrompa a interação, preserve as informações relevantes e consulte o canal oficial de suporte ou a equipe responsável. Ao ajudar uma colega, evite culpá-la: golpes exploram atenção, emoções e situações reais de pressão.\n\nTreine usando situações fictícias. Investigar um endereço desconhecido clicando nele não é necessário para aprender a identificar sinais de risco. Uma boa análise explica os indícios e escolhe um próximo passo seguro, sem apresentar uma suspeita como fato confirmado.",
+    "exercise": "Escreva três mensagens fictícias: uma comunicação esperada, uma com pedido de código de acesso e uma com urgência para pagamento. Para cada uma, liste os sinais que merecem atenção e o canal independente que você usaria para confirmar a informação.",
+    "videoUrl": "",
+    "materialUrl": ""
+   },
+   {
+    "id": "digital-3",
+    "title": "Colaboração, autoria e cuidado",
+    "body": "Um ambiente de aprendizagem funciona melhor quando todas sabem como participar. Defina combinados sobre horários, divisão de tarefas, linguagem e canais de comunicação. Perguntar antes de supor ajuda a reconhecer dificuldades diferentes de acesso, disponibilidade e experiência.\n\nAo compartilhar um material, indique a autoria e a fonte. Um texto encontrado na internet continua tendo autoria, mesmo quando é fácil copiá-lo. Produzir uma síntese com suas palavras e informar as referências facilita a verificação e valoriza o trabalho de quem produziu o conteúdo.\n\nAcessibilidade faz parte do planejamento. Textos claros, bom contraste, descrição de imagens informativas e materiais que não dependem apenas de cor ajudam mais pessoas a participar. Em uma apresentação, explique também o que está sendo mostrado. Em um grupo de mensagens, prefira orientações organizadas a uma sequência de instruções dispersas.\n\nFerramentas de inteligência artificial podem apoiar rascunhos e ideias, mas seus resultados precisam ser revisados. Não compartilhe dados pessoais ou documentos restritos sem autorização. Verifique informações e assuma responsabilidade pelo que entregar. Um trabalho colaborativo registra decisões e permite que outras pessoas compreendam como a solução foi construída.",
+    "exercise": "Crie um acordo de colaboração para uma equipe de três pessoas. Inclua divisão de tarefas, créditos, revisão de materiais e uma medida de acessibilidade. Depois aplique o acordo a um pequeno guia ou apresentação e descreva o que foi melhorado.",
+    "videoUrl": "",
+    "materialUrl": ""
+   }
+  ],
+  "questions": [
+   {
+    "id": "d-q1",
+    "prompt": "Qual prática fortalece a proteção de contas?",
+    "options": [
+     "Usar uma única senha em todos os serviços",
+     "Combinar senha exclusiva com verificação em duas etapas",
+     "Compartilhar códigos com o grupo para facilitar o acesso",
+     "Salvar a senha em qualquer computador compartilhado"
+    ],
+    "correctIndex": 1,
+    "explanation": "Senhas distintas reduzem o impacto de um vazamento e uma segunda etapa acrescenta proteção."
+   },
+   {
+    "id": "d-q2",
+    "prompt": "Uma mensagem inesperada pede um código de acesso. Qual é o próximo passo mais adequado?",
+    "options": [
+     "Enviar logo para não perder o prazo",
+     "Responder com a senha em vez do código",
+     "Confirmar o pedido por um canal oficial independente",
+     "Repassar para todas as colegas com os dados da conta"
+    ],
+    "correctIndex": 2,
+    "explanation": "A confirmação independente evita confiar apenas no conteúdo da mensagem."
+   },
+   {
+    "id": "d-q3",
+    "prompt": "HTTPS em um site significa que:",
+    "options": [
+     "A conexão usa proteção, mas o site ainda pode ser malicioso",
+     "O conteúdo foi aprovado pela universidade",
+     "Qualquer compra é garantida",
+     "O autor do site foi validado pela sua equipe"
+    ],
+    "correctIndex": 0,
+    "explanation": "Proteção da conexão e confiabilidade do responsável são questões diferentes."
+   },
+   {
+    "id": "d-q4",
+    "prompt": "Uma colega só precisa ler um roteiro. Qual permissão atende melhor a essa necessidade?",
+    "options": [
+     "Administração de todo o espaço",
+     "Edição de todos os arquivos",
+     "Acesso à sua conta pessoal",
+     "Leitura do documento necessário"
+    ],
+    "correctIndex": 3,
+    "explanation": "Compartilhe apenas o acesso necessário para a tarefa."
+   },
+   {
+    "id": "d-q5",
+    "prompt": "Qual atitude favorece autoria e acessibilidade?",
+    "options": [
+     "Usar apenas cor para explicar as etapas",
+     "Copiar materiais sem informar a origem",
+     "Indicar as fontes e descrever imagens informativas",
+     "Publicar dados pessoais para mostrar transparência"
+    ],
+    "correctIndex": 2,
+    "explanation": "Referências e descrições tornam o material mais verificável e acessível."
+   }
+  ]
+ },
+ {
+  "id": "logica-programacao",
+  "title": "Lógica de programação para começar",
+  "category": "Programação",
+  "hours": 8,
+  "passingScore": 70,
+  "published": true,
+  "version": 1,
+  "summary": "Transforme um problema em passos, decisões e repetições que podem ser testados.",
+  "intro": "Curso piloto com leitura, exercícios no papel e um projeto prático. Reserve aproximadamente 2 horas para cada aula e mais 2 horas para testar o projeto e responder à avaliação. A carga planejada e os critérios técnicos são propostas para validação da coordenação.",
+  "practicePrompt": "Descreva um algoritmo para organizar inscrições em uma oficina: receber nome e confirmação de interesse, verificar se ainda há vagas, confirmar a inscrição ou registrar lista de espera. Apresente entradas, passos, uma condição, uma repetição e testes para três situações. Não inclua dados reais de participantes.",
+  "lessons": [
+   {
+    "id": "logica-1",
+    "title": "Problemas, entradas e saídas",
+    "body": "Programar começa antes de escrever código. Primeiro, compreenda o problema: o que precisa acontecer, para quem e sob quais condições? Separe a situação em partes menores. Organizar inscrições, por exemplo, pode envolver receber um interesse, verificar vagas e devolver uma confirmação.\n\nAs entradas são as informações que o algoritmo recebe. O processamento é a sequência de ações que transforma essas informações. A saída é o resultado produzido. Dizer apenas “resolver inscrições” não esclarece esses elementos; dizer “receber a quantidade de vagas e uma lista de interessadas, comparar as quantidades e separar confirmadas de lista de espera” já permite discutir o funcionamento.\n\nUm algoritmo é uma sequência organizada de instruções. Para que outra pessoa consiga executá-lo, cada passo precisa ser compreensível e ocorrer em uma ordem adequada. Pular uma informação importante pode gerar comportamentos diferentes. Testar o roteiro com alguém é uma forma de encontrar essas lacunas.\n\nUma variável representa um valor que pode ser utilizado durante o processo. Escolha nomes que comuniquem o significado: vagasDisponiveis é mais informativo do que x quando você está aprendendo. O nome não substitui a definição do que pode ser armazenado: uma quantidade e um nome de pessoa possuem funções diferentes.",
+    "exercise": "Escolha uma tarefa cotidiana e escreva um algoritmo de oito a doze passos. Liste entradas e saídas. Peça a alguém para executar o roteiro sem completar as lacunas por conta própria e registre duas melhorias.",
+    "videoUrl": "",
+    "materialUrl": ""
+   },
+   {
+    "id": "logica-2",
+    "title": "Decisões e repetições",
+    "body": "Uma condição permite escolher um caminho. No formato “se houver vagas, confirmar inscrição; senão, registrar espera”, o resultado depende de uma informação verificada naquele momento. Escreva as condições de modo que seja possível responder se são verdadeiras ou falsas.\n\nAs comparações precisam respeitar os limites do problema. Se a oficina tem capacidade para dez pessoas e já existem dez inscrições confirmadas, ainda há vaga? Testar justamente o limite ajuda a perceber erros que não aparecem com quantidades pequenas. Operadores como maior que, menor que e igual a expressam relações entre valores.\n\nUma repetição executa um conjunto de passos várias vezes. Você pode repetir para cada elemento de uma lista ou enquanto uma condição permanecer válida. Em ambos os casos, precisa compreender o que muda a cada rodada e o que faz a repetição terminar.\n\nImagine verificar cada inscrição em uma lista. Em cada rodada, leia uma pessoa, confira o número de vagas, tome uma decisão e avance para a próxima. Se o algoritmo nunca avançar, pode repetir indefinidamente a mesma situação. Se atualizar a quantidade de vagas no momento errado, pode confirmar mais pessoas do que a capacidade permite.",
+    "exercise": "Escreva um pseudocódigo que percorra cinco inscrições fictícias para uma oficina com três vagas. Marque a condição usada, o valor das vagas após cada rodada e o momento em que cada pessoa entra na lista de espera.",
+    "videoUrl": "",
+    "materialUrl": ""
+   },
+   {
+    "id": "logica-3",
+    "title": "Testar, explicar e melhorar",
+    "body": "Um algoritmo não está pronto apenas porque funcionou uma vez. Teste casos esperados, casos de limite e entradas que não atendem ao combinado. Para inscrições, experimente uma lista vazia, exatamente a capacidade e uma quantidade acima da capacidade.\n\nUma tabela de execução ajuda a acompanhar os valores. Crie colunas para o passo, a entrada analisada, o número de vagas e a decisão. Preencha uma linha a cada rodada. Ao comparar o resultado esperado com o obtido, você localiza o ponto em que o raciocínio se afastou do objetivo.\n\nEncontrar um erro não é um fracasso: é uma informação sobre o processo. Descreva a diferença observada, formule uma hipótese, altere uma parte e teste novamente. Mudar muitas coisas ao mesmo tempo dificulta entender qual alteração resolveu o problema.\n\nPor fim, explique sua solução para outra pessoa. Uma boa explicação apresenta o objetivo, as entradas, as regras e os testes. Comentários e nomes claros ajudam, mas não compensam instruções contraditórias. Uma solução simples que pode ser compreendida e verificada é um ótimo começo para aprender programação.",
+    "exercise": "Monte uma tabela de testes do projeto de inscrições com pelo menos três cenários. Inclua o resultado esperado e uma explicação do caminho percorrido. Revise uma condição e demonstre por que a versão final respeita o limite de vagas.",
+    "videoUrl": "",
+    "materialUrl": ""
+   }
+  ],
+  "questions": [
+   {
+    "id": "l-q1",
+    "prompt": "Em um algoritmo de inscrições, a quantidade de vagas recebida pelo sistema é uma:",
+    "options": [
+     "Saída obrigatória",
+     "Entrada",
+     "Repetição",
+     "Interface gráfica"
+    ],
+    "correctIndex": 1,
+    "explanation": "Entradas são informações recebidas para executar o processamento."
+   },
+   {
+    "id": "l-q2",
+    "prompt": "Qual estrutura escolhe entre confirmar inscrição e registrar espera?",
+    "options": [
+     "Uma condição",
+     "Um nome de arquivo",
+     "Uma cor de tela",
+     "Uma imagem"
+    ],
+    "correctIndex": 0,
+    "explanation": "A decisão depende de verificar uma condição, como haver vagas."
+   },
+   {
+    "id": "l-q3",
+    "prompt": "Uma repetição deve ter:",
+    "options": [
+     "Sempre exatamente duas rodadas",
+     "Nenhuma alteração de valores",
+     "Uma forma compreensível de avançar e terminar",
+     "Somente informações verdadeiras"
+    ],
+    "correctIndex": 2,
+    "explanation": "O avanço e o critério de encerramento evitam repetir indefinidamente a mesma situação."
+   },
+   {
+    "id": "l-q4",
+    "prompt": "Qual caso ajuda a testar o limite de uma oficina com dez vagas?",
+    "options": [
+     "Apenas uma inscrição",
+     "Nenhuma informação de capacidade",
+     "Trocar a cor do formulário",
+     "Exatamente dez inscrições e depois onze"
+    ],
+    "correctIndex": 3,
+    "explanation": "Testes no limite e logo acima dele revelam erros de comparação."
+   },
+   {
+    "id": "l-q5",
+    "prompt": "Ao investigar um erro, é útil:",
+    "options": [
+     "Alterar todas as instruções sem registrar resultados",
+     "Comparar o resultado esperado com o obtido e testar uma hipótese",
+     "Considerar o primeiro resultado como definitivo",
+     "Apagar os casos que falharam"
+    ],
+    "correctIndex": 1,
+    "explanation": "Uma investigação organizada permite entender por que a alteração funciona."
+   }
+  ]
+ },
+ {
+  "id": "primeira-pagina-web",
+  "title": "Sua primeira página na web",
+  "category": "Desenvolvimento web",
+  "hours": 8,
+  "passingScore": 70,
+  "published": true,
+  "version": 1,
+  "summary": "Crie uma página simples com HTML, CSS e atenção à acessibilidade.",
+  "intro": "Laboratório piloto para produzir uma página autoral. Planejamento: 2 horas de estrutura, 2 horas de estilo, 2 horas de revisão e 2 horas para finalizar e apresentar o projeto. A carga é proposta e não representa frequência automaticamente comprovada.",
+  "practicePrompt": "Construa uma página de apresentação de um projeto fictício. Inclua um título principal, dois blocos de conteúdo, uma lista, um link e um estilo próprio. Explique como você revisou contraste, leitura no celular e navegação por teclado. Cole seu código ou um link com uma síntese do que aprendeu.",
+  "lessons": [
+   {
+    "id": "web-1",
+    "title": "Estrutura com HTML",
+    "body": "Uma página pode ser criada com um editor de texto e aberta em um navegador. O HTML organiza o conteúdo: títulos, parágrafos, listas, links e outras partes. O CSS descreve a apresentação. Comece pelo significado do conteúdo antes de escolher cores e tamanhos.\n\nUm documento básico inclui a declaração <!doctype html>, o elemento html, um head com informações sobre a página e um body com o conteúdo exibido. No head, defina a codificação UTF-8 e um title que identifique a página na aba do navegador. O atributo lang=\"pt-BR\" informa o idioma principal.\n\nNo body, use um h1 para o título principal e organize seções com títulos coerentes. Parágrafos são representados por p; uma lista sem ordem usa ul e li. Um link usa a, com seu destino no atributo href. Escreva um texto de link que explique o destino, em vez de depender apenas de “clique aqui”.\n\nExemplo para experimentar:\n<!doctype html>\n<html lang=\"pt-BR\">\n<head><meta charset=\"UTF-8\"><title>Meu projeto</title></head>\n<body><h1>Meu projeto</h1><p>Uma ideia para a comunidade.</p></body>\n</html>\n\nSalve o arquivo como index.html e abra-o no navegador. Após cada alteração, salve o arquivo e atualize a página. Trabalhe com conteúdo fictício ou autorizado.",
+    "exercise": "Crie o index.html de um projeto. Acrescente dois subtítulos, três parágrafos, uma lista e um link com texto descritivo. Depois explique, em suas palavras, a diferença entre o title da aba e o h1 da página.",
+    "videoUrl": "",
+    "materialUrl": ""
+   },
+   {
+    "id": "web-2",
+    "title": "Apresentação com CSS",
+    "body": "Uma regra CSS combina um seletor e declarações. O seletor identifica o que receberá o estilo; cada declaração possui uma propriedade e um valor. Por exemplo, body { color: #482c2f; background: #fcf8f4; } define cores para o corpo da página.\n\nVocê pode usar um arquivo style.css e vinculá-lo no head com <link rel=\"stylesheet\" href=\"style.css\">. Manter os estilos organizados ajuda a localizar e revisar as escolhas. Classes permitem aplicar um mesmo conjunto de estilos a elementos com funções semelhantes.\n\nO modelo de caixa ajuda a entender o espaço ocupado: conteúdo, padding, border e margin. Padding cria espaço interno; margin separa elementos externamente. Uma largura fixa muito grande pode provocar rolagem horizontal em telas pequenas. Experimente uma área com width: 100%, max-width e margens laterais adequadas.\n\nPara organizar blocos, você pode começar com um fluxo simples, um abaixo do outro. Depois explore flex ou grid quando houver uma necessidade clara. Evite acrescentar muitas regras sem testar o resultado. Escolha uma família de fonte legível, espaço entre linhas e contraste suficiente. A aparência deve ajudar a compreender o conteúdo.",
+    "exercise": "Crie um arquivo CSS com cores, espaçamento e uma área central para o conteúdo. Teste dois tamanhos de janela. Anote quais regras controlam a leitura e quais criaram espaço entre os blocos.",
+    "videoUrl": "",
+    "materialUrl": ""
+   },
+   {
+    "id": "web-3",
+    "title": "Revisão e apresentação",
+    "body": "Uma página é usada de maneiras diferentes. Algumas pessoas navegam com teclado, ampliam o texto ou utilizam leitores de tela. A revisão deve considerar essas formas de acesso desde o começo.\n\nUse o teclado para percorrer os links e botões. O foco precisa ser visível para indicar onde você está. Um botão realiza uma ação; um link leva a um destino. Evite criar controles apenas com elementos genéricos se os elementos próprios já atendem à necessidade.\n\nImagens que transmitem informação precisam de uma descrição alternativa adequada ao contexto. Uma imagem puramente decorativa pode ter texto alternativo vazio. Não dependa somente de cor para indicar estados importantes: acrescente palavras ou símbolos compreensíveis.\n\nTeste a página em uma janela estreita e com texto ampliado. Verifique se o conteúdo continua disponível, se os links são compreensíveis e se não há blocos sobrepostos. Peça que outra pessoa tente encontrar uma informação e observe as dificuldades sem antecipar a resposta.\n\nAo apresentar o projeto, conte qual problema ele aborda, quais decisões você tomou e quais testes realizou. Uma primeira página não precisa ter muitos recursos. Mostrar o processo, reconhecer os limites e explicar como melhorar faz parte da formação.",
+    "exercise": "Revise sua página com teclado, em uma janela estreita e com texto ampliado. Registre pelo menos três ajustes e o motivo de cada um. Organize o código e uma apresentação curta para compor a entrega prática.",
+    "videoUrl": "",
+    "materialUrl": ""
+   }
+  ],
+  "questions": [
+   {
+    "id": "w-q1",
+    "prompt": "Qual é o papel principal do HTML?",
+    "options": [
+     "Organizar o conteúdo e sua estrutura",
+     "Substituir todos os estilos visuais",
+     "Garantir que um site seja oficial",
+     "Hospedar a página automaticamente"
+    ],
+    "correctIndex": 0,
+    "explanation": "HTML descreve a estrutura e o significado dos elementos do conteúdo."
+   },
+   {
+    "id": "w-q2",
+    "prompt": "Qual elemento define o título exibido na aba do navegador?",
+    "options": [
+     "p",
+     "title",
+     "li",
+     "body"
+    ],
+    "correctIndex": 1,
+    "explanation": "O title fica no head; o título principal do conteúdo pode ser um h1."
+   },
+   {
+    "id": "w-q3",
+    "prompt": "No modelo de caixa, padding representa:",
+    "options": [
+     "O destino de um link",
+     "O nome do documento",
+     "Espaço interno entre conteúdo e borda",
+     "Apenas o espaço externo entre blocos"
+    ],
+    "correctIndex": 2,
+    "explanation": "Padding é o espaço interno; margin é o espaço externo."
+   },
+   {
+    "id": "w-q4",
+    "prompt": "Para revisar a navegação por teclado, você deve:",
+    "options": [
+     "Remover todos os links",
+     "Ocultar o foco para deixar a tela limpa",
+     "Usar apenas imagens como botões",
+     "Percorrer os controles e verificar se o foco está visível"
+    ],
+    "correctIndex": 3,
+    "explanation": "O foco visível ajuda a identificar qual controle receberá a próxima ação."
+   },
+   {
+    "id": "w-q5",
+    "prompt": "Qual texto de link comunica melhor seu destino?",
+    "options": [
+     "Clique aqui",
+     "Mais",
+     "Consultar o roteiro da oficina",
+     "Link"
+    ],
+    "correctIndex": 2,
+    "explanation": "Um texto descritivo permite compreender o destino com mais autonomia."
+   }
+  ]
+ }
+]

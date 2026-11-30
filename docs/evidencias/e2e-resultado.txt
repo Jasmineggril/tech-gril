@@ -1,0 +1,29 @@
+✓ Ana (celular): login leva às boas-vindas
+✓ Ana: aceita regras e vê equipe do programa
+✓ Ana: responde diagnóstico inicial e condições de acesso
+✓ Ana: matricula-se em Cidadania e segurança digital
+✓ Ana: rascunho do exercício salva no banco e persiste após recarregar
+✓ Ana: conclui as 3 aulas (status visual)
+✓ Ana: questionário corrigido no servidor (1ª tentativa abaixo da nota)
+✓ Ana: refaz o questionário e atinge a nota mínima
+   status: ✓ Atividade entregue! Você receberá o feedback aqui e nas notificações.
+✓ Ana: entrega a atividade prática
+✓ Ana: envia dúvida na aula e pedido reservado de ajuda
+✓ Ana: solicita mentoria
+✓ Bia: não acessa área da equipe nem registro de outra participante
+✓ Mentora: vê a entrega da Ana e corrige com feedback
+✓ Mentora: responde a dúvida da aula
+✓ Mentora: registra orientação da mentoria
+✓ Mentora: acompanhamento lista Ana (turma) e não lista Bia
+✓ Ana: painel mostra feedback e curso concluído
+✓ Ana: solicita validação para certificação
+✓ Ana: registro interno identificado como sem validade institucional
+✓ Coordenação: conduz a certificação até o documento emitido
+✓ Ana: vê o certificado institucional disponível
+✓ Coordenação: cria e valida atividade com presença e evidência
+✓ Coordenação: relatório conta Ana uma única vez e horas validadas
+✓ Coordenação: trilha de auditoria registra decisões
+✓ Bia: tentar abrir registro de conclusão da Ana retorna 404
+✓ Laboratório HTML/CSS/JS executa isolado
+✓ Telas principais no computador (capturas)
+27/27 etapas OK

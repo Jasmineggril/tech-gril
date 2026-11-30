@@ -1,0 +1,23 @@
+✓ Ativação pública não cria conta para e-mail fora da configuração protegida (resposta neutra)
+✓ jasmine: ativa a conta com senha própria (mesma resposta neutra) — conta no Neon Auth, senha com hash, e-mail ainda não verificado
+✓ jasmine: sem verificar o e-mail, NÃO acessa a gestão (banco e servidor) — código errado recusado; papel efetivo no banco = participante
+✓ jey: ativa a conta com senha própria (mesma resposta neutra) — conta no Neon Auth, senha com hash, e-mail ainda não verificado
+✓ jey: sem verificar o e-mail, NÃO acessa a gestão (banco e servidor) — código errado recusado; papel efetivo no banco = participante
+✓ cintia: ativa a conta com senha própria (mesma resposta neutra) — conta no Neon Auth, senha com hash, e-mail ainda não verificado
+✓ cintia: sem verificar o e-mail, NÃO acessa a gestão (banco e servidor) — código errado recusado; papel efetivo no banco = participante
+✓ jasmine: entra com credencial individual e acessa as 22 telas administrativas — todas 200
+✓ jey: entra com credencial individual e acessa as 22 telas administrativas — todas 200
+✓ cintia: entra com credencial individual e acessa as 22 telas administrativas — todas 200
+✓ As três têm poderes equivalentes: cada uma cria e exclui uma escola (vai para a lixeira) e restaura — 3 exclusões com autora registrada; restauração ok
+✓ E-mail das contas aparece mascarado; revelar exige a senha e fica na auditoria
+✓ Alternância: cada uma vai para 'Minha área de participante' e volta
+✓ Progresso individual: Jasmine e Jeysllene se matriculam; só a Jasmine conclui a aula 1 — 1 aula concluída só para a Jasmine; Cíntia sem matrícula
+✓ Persistência: Jasmine sai, entra no celular (outro dispositivo) e vê a aula concluída
+✓ Ninguém corrige a própria entrega nem decide a própria certificação (trava no servidor) — bloqueado pela interface e pelo servidor
+✓ Alteração de senha (Jeysllene): a antiga deixa de funcionar e a nova funciona
+✓ Recuperação de senha (Cíntia): mensagem neutra, token individual de uso único — token válido por ~60 min; reutilização recusada
+✓ Participante comum (Bia) não acessa nenhuma tela administrativa
+✓ Trava da última administradora (banco): não é possível desativar todas
+✓ Desativar conta encerra as sessões e bloqueia o acesso; reativar restaura
+
+21/21 etapas OK

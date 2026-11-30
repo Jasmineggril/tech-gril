@@ -1,0 +1,10 @@
+{
+  "name": "TECH GIRL UnDF",
+  "short_name": "TECH GIRL",
+  "lang": "pt-BR",
+  "start_url": "/painel",
+  "display": "standalone",
+  "background_color": "#fbf6ef",
+  "theme_color": "#7a1f2b",
+  "icons": [{ "src": "/brand/techgirl-mark.png", "sizes": "192x192", "type": "image/png" }]
+}
