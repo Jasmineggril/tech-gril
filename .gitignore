@@ -41,6 +41,7 @@ yarn-error.log*
 /.codex/
 /outputs/
 /work/
+/tech-gril/
 
 # OS metadata
 .DS_Store
